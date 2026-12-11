@@ -1,6 +1,6 @@
 # Class Management System (PHP + MySQL)
 
-A small PHP web application to manage **Departments, Courses, Classes and Faculty**.
+A PHP web application to manage **Departments, Courses, Classes and Faculty**.
 Every table supports **Save, Edit, Delete and List** (with search).
 
 ## Requirements covered
